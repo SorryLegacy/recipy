@@ -1,0 +1,63 @@
+.App {
+  text-align: center;
+}
+
+.layout {
+  min-height: 100vh;
+}
+
+.logo {
+  float: left;
+  width: 120px;
+  height: 31px;
+  margin: 16px 24px 16px 0;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.ant-row-rtl .logo {
+  float: right;
+  margin: 16px 0 16px 24px;
+}
+
+.site-layout-background {
+  background: #fff;
+}
+
+.recipe-card {
+  margin-bottom: 16px;
+}
+
+.recipe-filters {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: #f5f5f5;
+  border-radius: 6px;
+}
+
+.recipe-form {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.recipe-detail {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.ingredient-tag {
+  margin: 2px;
+}
+
+.difficulty-easy {
+  color: #52c41a;
+}
+
+.difficulty-medium {
+  color: #faad14;
+}
+
+.difficulty-hard {
+  color: #f5222d;
+}
+
+
